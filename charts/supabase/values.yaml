@@ -532,7 +532,7 @@ storage:
   image:
     repository: supabase/storage-api
     pullPolicy: IfNotPresent
-    tag: v1.101.4@sha256:94a00653ea36f54c27cb3fe7955160eec8aa5f812dfb585662e382ea9dc7d137
+    tag: v1.101.5@sha256:8e78705e93dff55f91535d1fac2a687a87c89b4f3f93b2268f81157294110f28
   imagePullSecrets: []
   replicaCount: 1
   nameOverride: ""
