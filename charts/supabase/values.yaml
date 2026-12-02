@@ -371,7 +371,7 @@ realtime:
   image:
     repository: supabase/realtime
     pullPolicy: IfNotPresent
-    tag: v2.181.0@sha256:27812acbb70de5ea9b6a72c180c9ff4248003e21a660e01ab72a372317152c0b
+    tag: v2.182.1@sha256:515f66a22148fa43bd8b18804297e59c70a5193cd437261094159af1996c6ff9
   imagePullSecrets: []
   nameOverride: ""
   fullnameOverride: ""
