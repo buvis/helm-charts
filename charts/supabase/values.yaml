@@ -453,7 +453,7 @@ meta:
   image:
     repository: supabase/postgres-meta
     pullPolicy: IfNotPresent
-    tag: v0.100.1@sha256:fb86956e979d155e44db9ab3a410177de84030472f71ef9119969c2cd50cc025
+    tag: v1.1.1@sha256:8bd2a35fe2d514effadade36b0500de6f950812bacc5bc3ac688545246de678e
   imagePullSecrets: []
   replicaCount: 1
   nameOverride: ""
