@@ -371,7 +371,7 @@ realtime:
   image:
     repository: supabase/realtime
     pullPolicy: IfNotPresent
-    tag: v2.190.9@sha256:0602c86aae972982440535b9d4910c0ae9033414dd39086c7364ff249aa254f2
+    tag: v2.190.10@sha256:b88f61f5ca40d9318457ff6287c8d91dd43a00072698f503d560bea52d22fdfb
   imagePullSecrets: []
   nameOverride: ""
   fullnameOverride: ""
@@ -532,7 +532,7 @@ storage:
   image:
     repository: supabase/storage-api
     pullPolicy: IfNotPresent
-    tag: v1.109.0@sha256:b046a2c195b1d8fa58cfad7d97d1e93874d91d5b49a454295d0590f8e06048d8
+    tag: v1.109.1@sha256:5d84752555e949c91a1ec45da0cc02371e1a072973d84a6c3d61731ef0a4d65c
   imagePullSecrets: []
   replicaCount: 1
   nameOverride: ""
