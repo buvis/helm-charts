@@ -25,7 +25,7 @@ db:
   image:
     repository: supabase/postgres
     pullPolicy: IfNotPresent
-    tag: 17.12.0.006@sha256:1fe65f6411963e7aee04b9bbf4dbec784879cf179e447ca54b040454bb01e6a7
+    tag: 17.12.0.008@sha256:8a533c32c5387276d31945cc57e0dfb9687c42c8e94cf7106f26431444d688e8
   imagePullSecrets: []
   replicaCount: 1
   nameOverride: ""
@@ -371,7 +371,7 @@ realtime:
   image:
     repository: supabase/realtime
     pullPolicy: IfNotPresent
-    tag: v2.190.15@sha256:c2d03347b00ecee6adb3ef72b38138506fef2e5abf2da6e0ad011451cd8a88e4
+    tag: v2.190.16@sha256:ea6cedba17fe6e0364f0bc7957c494aa02afbfb9c00c65681684f6703a440869
   imagePullSecrets: []
   nameOverride: ""
   fullnameOverride: ""
@@ -532,7 +532,7 @@ storage:
   image:
     repository: supabase/storage-api
     pullPolicy: IfNotPresent
-    tag: v1.109.2@sha256:6b5dd184567daaaf6ad9b3447be2ca22f200857e25b8ff02cf662ff487bea08d
+    tag: v1.109.4@sha256:f83474f87d346fb939529891bfa9e16bacfdbe8932548bc09830c04f18bd8126
   imagePullSecrets: []
   replicaCount: 1
   nameOverride: ""
