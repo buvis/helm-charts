@@ -625,7 +625,7 @@ kong:
   image:
     repository: kong
     pullPolicy: IfNotPresent
-    tag: 3.9.5@sha256:68befe568d7fa6b97106cce18c619659529a065c6ae9d7717b77e906bf216e9e
+    tag: 3.9.5@sha256:4b9d225428bbb20c82a10df3436844811e3f64b4a866df05e6b1eb38f7c17041
   imagePullSecrets: []
   replicaCount: 1
   nameOverride: ""
