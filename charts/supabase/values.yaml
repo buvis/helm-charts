@@ -532,7 +532,7 @@ storage:
   image:
     repository: supabase/storage-api
     pullPolicy: IfNotPresent
-    tag: v1.111.2@sha256:468224a0b3a772820582344af214bc079c73868e9106c59f8405da872b0a266e
+    tag: v1.112.4@sha256:a312c1b1b0b241fe9bdddcd53f006056d9660db1c9e2e2bcca2180db0e0a77e8
   imagePullSecrets: []
   replicaCount: 1
   nameOverride: ""
@@ -625,7 +625,7 @@ kong:
   image:
     repository: kong
     pullPolicy: IfNotPresent
-    tag: 3.9.5@sha256:4b9d225428bbb20c82a10df3436844811e3f64b4a866df05e6b1eb38f7c17041
+    tag: 3.9.5@sha256:f39e2df1b00f104c8c430f423e6753b669a901da7bb420803524dafdf6594683
   imagePullSecrets: []
   replicaCount: 1
   nameOverride: ""
