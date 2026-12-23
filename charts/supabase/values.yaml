@@ -25,7 +25,7 @@ db:
   image:
     repository: supabase/postgres
     pullPolicy: IfNotPresent
-    tag: 17.12.0.012@sha256:407e2a430da86b95e9bd135dc2fab113265a6074d9c64b20e4f098829c98f626
+    tag: 17.12.0.013@sha256:1609fec2bcbc10119c7d67684ac7f8e673c32eab4abdf04e3603bb6cfe844138
   imagePullSecrets: []
   replicaCount: 1
   nameOverride: ""
@@ -532,7 +532,7 @@ storage:
   image:
     repository: supabase/storage-api
     pullPolicy: IfNotPresent
-    tag: v1.112.36@sha256:c3b0f0aae2aebea02e88916187f394849c5adf3c65078cd1583c7ef1d4e5562f
+    tag: v1.112.43@sha256:11f47124685cfe3c728f028ff942c0827dfc044bc589d8a4255857b38115a20f
   imagePullSecrets: []
   replicaCount: 1
   nameOverride: ""
