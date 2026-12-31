@@ -6,7 +6,7 @@ replicaCount: 1
 
 image:
   repository: buvis/mopidy
-  tag: "v3.70.0@sha256:83b984a9617a4fa6ae8d575c596ba13c675839a7e151141fa1cf74af85bc3cf1"
+  tag: "v3.70.0@sha256:fd02f780abc663b36ed605e5e6fb02c4d56f6edad9849024db89d677b76cd115"
   pullPolicy: IfNotPresent
 
 imagePullSecrets: []
